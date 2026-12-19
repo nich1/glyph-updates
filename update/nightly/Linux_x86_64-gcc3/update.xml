@@ -1,12 +1,2 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<updates>
-  <update type="minor"
-          appVersion="162.0.0.118"
-          platformVersion="162.0"
-          buildID="20261218070536"
-          detailsURL="https://github.com/nich1/glyph-browser/releases/tag/nightly">
-    <patch type="complete"
-           URL="https://github.com/nich1/glyph-browser/releases/download/nightly/glyph-nightly-20261217-fd58113-linux-x86_64.complete.mar"
-           size="94050398"/>
-  </update>
-</updates>
+<updates></updates>
